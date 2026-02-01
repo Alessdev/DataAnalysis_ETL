@@ -1,0 +1,17 @@
+OrderNumber|OrderTimestamp|BuyerEmail|ItemDescription|ProductCategory|ItemCount|PricePerUnit|OrderTotal
+MKT2024-001|15-Jan-2024 08:30|comprador1@example.com|Laptop Lenovo ThinkPad|Electronics|1|4500|4500
+MKT2024-002|16-Jan-2024 10:15|ana.torres@yahoo.com|mouse logitech|Accessories|2|45.5|91
+MKT2024-003|17-Jan-2024 12:00|BUYER3@TEST.COM|Monitor Samsung 27"|Electronics|1|1200|1200
+MKT2024-004|18-Jan-2024 14:30|carlos.rivera@gmail.com|  Laptop ASUS ROG  |Electronics|1|5800|5800
+MKT2024-005|19-Jan-2024 09:45||Teclado Inalambrico|Accessories|1|95|95
+MKT2024-006|20-Jan-2024 11:20|isabel.rojas@hotmail.com|Audifonos Sony|accessories|2|120|240
+MKT2024-007|21-Jan-2024 13:50|fernando.castro@yahoo.com|Webcam 4K|Electronics|1|450|450
+MKT2024-008|22-Jan-2024 15:10|sofia.morales@gmail.com|LAPTOP HP PAVILION|Electronics|1|2500|2500
+MKT2024-009|23-Jan-2024 16:25|null|Mouse Gamer RGB|Accessories|1|85|85
+MKT2024-010|24-Jan-2024 10:40|gabriela.ramirez@gmail.com|Teclado Mecanico|Accessories|2|180|360
+MKT2024-011|15-Jan-2024 08:45|duplicate.user@test.com|Monitor LG 24"|Electronics|1|850|850
+MKT2024-012|16-Jan-2024 12:30|lucia.mendoza@outlook.com|laptop dell inspiron|Electronics|1|3200|3200
+MKT2024-013|17-Jan-2024 14:00|roberto.diaz@gmail.com|Mouse Logitech|Accessories|1|N/A|45.50
+MKT2024-014|18-Jan-2024 09:30|carmen.flores@gmail.com|Audifonos Sony|Accessories|1|120|
+MKT2024-015|19-Jan-2024 11:00|luis.vargas@gmail.com|Webcam Logitech|Electronics|1|250|250
+MKT2024-002|16-Jan-2024 10:15|ana.torres@yahoo.com|mouse logitech|Accessories|2|45.5|91

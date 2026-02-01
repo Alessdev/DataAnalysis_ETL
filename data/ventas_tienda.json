@@ -1,0 +1,165 @@
+[
+  {
+    "transaction_id": "STORE-101",
+    "date": "2024-01-15T10:30:00",
+    "customer": {
+      "email": "cliente1@example.com"
+    },
+    "items": [
+      {
+        "name": "laptop hp pavilion",
+        "cat": "Electronica",
+        "qty": 1,
+        "price": 2500.00
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-102",
+    "date": "2024-01-16T14:20:00",
+    "customer": {
+      "email": "maria.gonzales@hotmail.com"
+    },
+    "items": [
+      {
+        "name": "TECLADO MECANICO",
+        "cat": "Accesorios",
+        "qty": 1,
+        "price": 180.00
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-103",
+    "date": "2024-01-17T09:15:00",
+    "customer": null,
+    "items": [
+      {
+        "name": "Mouse Logitech",
+        "cat": "Accesorios",
+        "qty": 3,
+        "price": 45.50
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-104",
+    "date": "2024-01-18T16:45:00",
+    "customer": {
+      "email": "PEDRO.SANCHEZ@GMAIL.COM"
+    },
+    "items": [
+      {
+        "name": "Monitor LG 24 pulgadas",
+        "cat": "Electronica",
+        "qty": 1,
+        "price": 850.00
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-105",
+    "date": "2024-01-19T11:30:00",
+    "customer": {
+      "email": "laura.martinez@yahoo.com"
+    },
+    "items": [
+      {
+        "name": "Laptop Dell Inspiron",
+        "cat": "Electrónica",
+        "qty": 1,
+        "price": 3200.00
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-106",
+    "date": "2024-01-20T13:00:00",
+    "customer": {
+      "email": "jose.lopez@gmail.com"
+    },
+    "items": [
+      {
+        "name": "audifonos sony",
+        "cat": "accesorios",
+        "qty": 2,
+        "price": 120.00
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-107",
+    "date": "2024-01-21T15:30:00",
+    "customer": {
+      "email": ""
+    },
+    "items": [
+      {
+        "name": "Webcam Logitech",
+        "cat": "Electrónica",
+        "qty": 1,
+        "price": 250.00
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-108",
+    "date": "2024-01-22T10:00:00",
+    "customer": {
+      "email": "carolina.vega@outlook.com"
+    },
+    "items": [
+      {
+        "name": "Teclado Mecanico",
+        "cat": "Accesorios",
+        "qty": 1,
+        "price": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-109",
+    "date": "2024-01-23T12:45:00",
+    "customer": {
+      "email": "miguel.ortiz@gmail.com"
+    },
+    "items": [
+      {
+        "name": "Laptop HP Pavilion",
+        "cat": "Electrónica",
+        "qty": 1,
+        "price": 2500.00
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-110",
+    "date": "2024-01-24T14:15:00",
+    "customer": {
+      "email": "patricia.nunez@hotmail.com"
+    },
+    "items": [
+      {
+        "name": "Mouse Gamer RGB",
+        "cat": "Accesorios",
+        "qty": 1,
+        "price": 85.00
+      }
+    ]
+  },
+  {
+    "transaction_id": "STORE-103",
+    "date": "2024-01-17T09:15:00",
+    "customer": {
+      "email": "duplicate@test.com"
+    },
+    "items": [
+      {
+        "name": "Mouse Logitech",
+        "cat": "Accesorios",
+        "qty": 3,
+        "price": 45.50
+      }
+    ]
+  }
+]

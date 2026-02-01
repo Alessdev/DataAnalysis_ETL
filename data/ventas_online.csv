@@ -1,0 +1,22 @@
+order_id,fecha,email_cliente,producto,categoria,cantidad,precio_unitario,total
+ORD-001,2024-01-15,juan.perez@gmail.com,Laptop HP Pavilion,Electrónica,1,S/ 2500.00,S/ 2500.00
+ORD-002,15/01/2024,maria.gonzales@hotmail.com,Mouse Logitech,Accesorios,2,S/45.50,S/91.00
+ORD-003,2024-01-16,CARLOS.RUIZ@GMAIL.COM,  Teclado Mecánico  ,accesorios,1,S/ 180.00,S/ 180.00
+ORD-004,16-01-2024,ana.torres@yahoo.com,Monitor LG 24",Electrónica,1,S/850.00,S/850.00
+ORD-005,2024/01/17,juan.perez@gmail.com,Mouse Logitech,Accesorios,1,S/ 45.50,S/ 45.50
+ORD-001,2024-01-15,juan.perez@gmail.com,Laptop HP Pavilion,Electrónica,1,S/ 2500.00,S/ 2500.00
+ORD-006,17/01/2024,pedro.sanchez@gmail.com,Laptop Dell Inspiron,ELECTRONICA,1,S/3200.00,S/3200.00
+ORD-007,2024-01-18,lucia.mendoza@outlook.com,Audífonos Sony,Accesorios,3,S/ 120.00,S/ 360.00
+ORD-008,18-01-2024,,,Mouse Logitech,Accesorios,1,S/ 45.50,S/ 45.50
+ORD-009,2024/01/19,roberto.diaz@gmail.com,Webcam Logitech,Electrónica,2,S/250.00,S/500.00
+ORD-010,19/01/2024,carmen.flores@gmail.com,Teclado Mecánico,Accesorios,1,NULL,S/ 180.00
+ORD-011,2024-01-20,fernando.castro@yahoo.com,Laptop HP Pavilion,Electrónica,1,S/ 2,500.00,S/ 2,500.00
+ORD-012,20-01-2024,isabel.rojas@hotmail.com,Monitor Samsung 27",Electrónica,1,S/1200.00,S/1200.00
+ORD-013,2024/01/21,luis.vargas@gmail.com,Mouse Gamer RGB,accesorios,2,S/ 85.00,S/ 170.00
+ORD-014,21/01/2024,N/A,Laptop Lenovo ThinkPad,Electrónica,1,S/4500.00,S/4500.00
+ORD-015,2024-01-22,sofia.morales@gmail.com,  Audífonos Sony  ,Accesorios,1,S/ 120.00,S/ 120.00
+ORD-016,22-01-2024,diego.herrera@outlook.com,Teclado Inalámbrico,Accesorios,1,S/95.00,S/95.00
+ORD-017,2024/01/23,valeria.jimenez@yahoo.com,Monitor LG 24",Electrónica,2,-,S/1700.00
+ORD-018,23/01/2024,andres.silva@gmail.com,Mouse Logitech,Accesorios,1,S/ 45.50,S/ 45.50
+ORD-019,2024-01-24,gabriela.ramirez@gmail.com,Laptop ASUS ROG,Electrónica,1,S/ 5,800.00,S/ 5,800.00
+ORD-020,24-01-2024,ricardo.gomez@hotmail.com,Webcam 4K,Electrónica,1,S/450.00,S/450.00
